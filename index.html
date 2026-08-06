@@ -1,11 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Greeshma | Portfolio</title>
+
+<title>Greeshma K M | Portfolio</title>
 
 <link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 </head>
 
@@ -13,7 +23,7 @@
 
 <header>
 
-<h1>GREESHMA K M</h1>
+<h2 class="logo">Greeshma.</h2>
 
 <nav>
 
@@ -26,134 +36,277 @@
 
 </nav>
 
-<button id="darkBtn">🌙</button>
+<button id="dark-btn">
+<i class="fa-solid fa-moon"></i>
+</button>
 
 </header>
 
-<section id="home">
+<!-- HOME -->
 
-<div class="home">
+<section id="home" class="hero">
 
-<div class="text">
+<div class="hero-text">
 
-<h2>Hello, I'm Greeshma</h2>
+<h3>Hello, I'm</h3>
 
-<p>Electronics and Communication Engineering Student passionate about Embedded Systems, Programming and VLSI.</p>
+<h1>Greeshma K M</h1>
 
-</div>
-
-<!-- Remove this image in without-picture branch -->
-
-
-</div>
-
-</section>
-
-<section id="about">
-
-<h2>About Me</h2>
+<h2><span id="typing"></span></h2>
 
 <p>
 
-I am an Electronics and Communication Engineering student with interest in Embedded Systems, Embedded C, Python, VLSI, Communication Systems and Web Development. I enjoy learning new technologies and building practical projects.
+Electronics and Communication Engineering student passionate about Embedded Systems, VLSI, Python, Embedded C and Web Development.
 
 </p>
 
+<div class="buttons">
+
+<a href="#contact" class="btn">Hire Me</a>
+
+<a href="#projects" class="btn2">Projects</a>
+
+</div>
+
+</div>
+
+<!-- Remove this image section in WITHOUT-PICTURE branch -->
+
+<div class="hero-image">
+
+<img src="https://cdn.phototourl.com/free/2026-08-05-52bd0178-4322-4567-a80a-22858765f359.jpg" alt="Greeshma">
+
+</div>
+
 </section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="glass">
+
+<p>
+
+I am currently pursuing my Bachelor of Engineering in Electronics and Communication Engineering.
+
+I enjoy learning modern technologies and building innovative projects related to Embedded Systems, IoT, VLSI and Programming.
+
+My goal is to become an Embedded Systems Engineer while continuously improving my technical and communication skills.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
 
 <section id="skills">
 
-<h2>Skills</h2>
+<h2 class="title">Skills</h2>
 
-<div class="cards">
+<div class="skill-container">
 
-<div class="card">C Programming</div>
+<div class="skill-card">
+<i class="fa-brands fa-python"></i>
+<h3>Python</h3>
+</div>
 
-<div class="card">Python</div>
+<div class="skill-card">
+<i class="fa-solid fa-c"></i>
+<h3>C Programming</h3>
+</div>
 
-<div class="card">HTML & CSS</div>
+<div class="skill-card">
+<i class="fa-solid fa-microchip"></i>
+<h3>Embedded C</h3>
+</div>
 
-<div class="card">JavaScript</div>
+<div class="skill-card">
+<i class="fa-solid fa-code"></i>
+<h3>HTML & CSS</h3>
+</div>
 
-<div class="card">Embedded C</div>
+<div class="skill-card">
+<i class="fa-brands fa-js"></i>
+<h3>JavaScript</h3>
+</div>
 
-<div class="card">SQL</div>
+<div class="skill-card">
+<i class="fa-solid fa-database"></i>
+<h3>SQL</h3>
+</div>
 
-<div class="card">VLSI Basics</div>
+<div class="skill-card">
+<i class="fa-solid fa-network-wired"></i>
+<h3>Communication Systems</h3>
+</div>
 
-<div class="card">Communication Skills</div>
-
-<div class="card">Problem Solving</div>
+<div class="skill-card">
+<i class="fa-solid fa-comments"></i>
+<h3>Communication Skills</h3>
+</div>
 
 </div>
 
 </section>
+
+<!-- PROJECTS -->
 
 <section id="projects">
 
-<h2>Projects</h2>
+<h2 class="title">Projects</h2>
 
-<div class="project">
+<div class="project-container">
+
+<div class="project-card">
 
 <h3>Smart Shopping Trolley</h3>
 
-<p>Automatic billing system using embedded technology.</p>
+<p>
+
+Automatic billing trolley using sensors and embedded technology.
+
+</p>
 
 </div>
 
-<div class="project">
-
-<h3>Smart Email System</h3>
-
-<p>Email automation using embedded concepts.</p>
-
-</div>
-
-<div class="project">
+<div class="project-card">
 
 <h3>Photon Link Communication</h3>
 
-<p>Visible light communication project using LEDs.</p>
+<p>
+
+Visible Light Communication system for wireless data transmission.
+
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>Smart Email System</h3>
+
+<p>
+
+An automation-based email project for efficient communication.
+
+</p>
+
+</div>
 
 </div>
 
 </section>
 
+<!-- EDUCATION -->
+
 <section id="education">
 
-<h2>Education</h2>
+<h2 class="title">Education</h2>
 
-<ul>
+<div class="timeline">
 
-<li>B.E. Electronics and Communication Engineering</li>
+<div class="timeline-item">
 
-<li>CGPA : 7.98</li>
+<h3>B.E - Electronics & Communication Engineering</h3>
 
-<li>VTU University</li>
+<p>
 
-</ul>
+VTU University
+
+</p>
+
+<p>
+
+CGPA : 7.98
+
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>PUC</h3>
+
+<p>
+
+83%
+
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>SSLC</h3>
+
+<p>
+
+87.04%
+
+</p>
+
+</div>
+
+</div>
 
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact">
 
-<h2>Contact</h2>
+<h2 class="title">Contact Me</h2>
 
-<p>Email : greeshmakm3017@gmail.com</p>
+<div class="contact-card">
 
-<p>LinkedIn :
-<a href="https://www.linkedin.com/in/greeshma-k-m-b7247841a">LinkedIn Profile</a></p>
+<p>
 
-<p>GitHub :
-<a href="https://github.com/GREESHMA-KM">GitHub Profile</a></p>
+<i class="fa-solid fa-envelope"></i>
+
+greeshmakm3017@gmail.com
+
+</p>
+
+<p>
+
+<i class="fa-brands fa-linkedin"></i>
+
+<a href="https://www.linkedin.com/in/greeshma-k-m-b7247841a">LinkedIn Profile</a>
+
+</p>
+
+<p>
+
+<i class="fa-brands fa-github"></i>
+
+<a href="https://github.com/GREESHMA-KM">GitHub Profile</a>
+
+</p>
+
+</div>
 
 </section>
 
 <footer>
 
-<p>© 2026 Greeshma K M</p>
+<p>
+
+© 2026 Greeshma K M | Portfolio
+
+</p>
 
 </footer>
+
+<button id="topBtn">
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
 
 <script src="script.js"></script>
 
